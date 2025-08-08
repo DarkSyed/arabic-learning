@@ -1,0 +1,13 @@
+node_modules/
+build/
+dist/
+coverage/
+*.log
+.DS_Store
+Thumbs.db
+
+# env files
+.env
+.env.*
+arabic-app/.env
+arabic-backend/.env
